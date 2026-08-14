@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="6-NumberOfDaysInMonth-ShortLogic/6-NumberOfDaysInMonth-ShortLogic.vcxproj" Id="507a8e65-ebb0-49e7-ac1f-18f0f24c6521" />
+</Solution>

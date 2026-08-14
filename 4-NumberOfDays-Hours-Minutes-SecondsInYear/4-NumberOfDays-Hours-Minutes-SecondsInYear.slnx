@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="4-NumberOfDays-Hours-Minutes-SecondsInYear/4-NumberOfDays-Hours-Minutes-SecondsInYear.vcxproj" Id="21f6f3f2-7c83-45e4-be9a-aed7ddb6a628" />
+</Solution>

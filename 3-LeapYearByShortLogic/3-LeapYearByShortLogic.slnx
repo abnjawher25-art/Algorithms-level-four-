@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="3-LeapYearByShortLogic/3-LeapYearByShortLogic.vcxproj" Id="ba2deca5-a101-4a97-a36a-71786e7876c0" />
+</Solution>

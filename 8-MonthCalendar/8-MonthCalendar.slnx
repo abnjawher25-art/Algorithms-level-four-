@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="8-MonthCalendar/8-MonthCalendar.vcxproj" Id="62ee711f-fafa-41df-b9ec-a3e5cece9dc8" />
+</Solution>
