@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="12-AddDaysToDate/12-AddDaysToDate.vcxproj" Id="a0b34171-dfc5-4502-be50-a422a229d8e0" />
+</Solution>

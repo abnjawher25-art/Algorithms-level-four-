@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="14-IsFirstDateEqualsSecondDate/14-IsFirstDateEqualsSecondDate.vcxproj" Id="5436d7be-1e5d-4db4-97a3-5e992aa77763" />
+</Solution>

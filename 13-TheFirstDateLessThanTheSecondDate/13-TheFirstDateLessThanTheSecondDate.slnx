@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="13-TheFirstDateLessThanTheSecondDate/13-TheFirstDateLessThanTheSecondDate.vcxproj" Id="3f156278-1513-4d46-b294-e0d830850260" />
+</Solution>

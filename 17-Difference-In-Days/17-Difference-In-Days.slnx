@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="17-Difference-In-Days/17-Difference-In-Days.vcxproj" Id="37cb7b7d-f5b9-49d2-aefc-fd239e951703" />
+</Solution>
