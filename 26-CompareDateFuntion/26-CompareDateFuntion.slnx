@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="26-CompareDateFuntion/26-CompareDateFuntion.vcxproj" Id="a731a4ef-1dcd-47bb-b725-6377a1d0b5fb" />
+</Solution>

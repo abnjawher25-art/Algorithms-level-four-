@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="22-DateManipulation/22-DateManipulation.vcxproj" Id="8a4c4448-eb8a-4e10-97e1-38ac989f8eae" />
+</Solution>

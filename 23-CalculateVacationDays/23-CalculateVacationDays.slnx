@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="23-CalculateVacationDays/23-CalculateVacationDays.vcxproj" Id="a90be84d-3b52-4f2b-b92b-4386867440c2" />
+</Solution>

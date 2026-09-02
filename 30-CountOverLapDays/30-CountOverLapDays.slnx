@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="30-CountOverLapDays/30-CountOverLapDays.vcxproj" Id="2d9e862c-9f7b-4da9-89bc-481bdf8c3aac" />
+</Solution>

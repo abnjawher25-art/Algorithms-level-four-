@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="29-IsDateWithinPeriod/29-IsDateWithinPeriod.vcxproj" Id="9fce18a3-4c71-49d7-a02b-fdf16b4c87f4" />
+</Solution>

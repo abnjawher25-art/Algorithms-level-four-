@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="27-IsOverLapPeriods/27-IsOverLapPeriods.vcxproj" Id="d24993f0-8479-42e6-b51c-c0c5b904a342" />
+</Solution>

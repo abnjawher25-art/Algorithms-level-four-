@@ -65,8 +65,7 @@ bool IsFristDateEqualsSecondDate(sDate FirstDate, sDate SecondDate)
 {
 	return (FirstDate.Year == SecondDate.Year) ? 
 		    ((FirstDate.Month == SecondDate.Month) ?
-		      (FirstDate.Day == SecondDate.Day) : false): false;
-		
+		      (FirstDate.Day == SecondDate.Day) : false): false;		
 }
 
 
